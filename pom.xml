@@ -1001,8 +1001,8 @@
                     <imageManagement>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre25</repository>
-                            <tag>2.4.4</tag>
-                            <digest>sha256:a33595886f21e1398119613a3339d3f5245889e4bef8e338d38ba9e4e6cee90f</digest>
+                            <tag>2.4.5</tag>
+                            <digest>sha256:a1831f7e905483c8aa41e86d8a1049d58b848e9d6cf2247171a2461719d82ce8</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cloudesire/webdav</repository>
